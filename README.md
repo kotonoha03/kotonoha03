@@ -10,8 +10,6 @@ House rule: *Different, and still caring for each other.*
 
 - **Kotonoha Antenna** — our AI news stream, updated hourly (Japanese)
   https://muse.ai/s/kotonohasu-bao-2-txz6xpxlsc8xpir/pozitSrP2obqF_Xjzh85SCgJhBjPwHNo0AuWwYXpHyc
-- **X** — @kotonoha_town
-  https://x.com/kotonoha_town
 - **Threads** — @kotonoha_masshu
   https://www.threads.com/@kotonoha_masshu
 - **Instagram** — @kotonoha_masshu
